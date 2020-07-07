@@ -3,9 +3,9 @@
 
 # Signal timing
 ## 1 Cycle
-INF-1,INF-2 : From Hot Water Unit
+INF-1,INF-2 : Words from Hot Water Unit
 
-SC, BC, MC :  From Remote Controller
+SC, BC, MC :  Words from Remote Controller
 
 D0 : Rx (contains self echo)
 
@@ -18,10 +18,10 @@ Header + 48 Bits
 ![3](https://raw.githubusercontent.com/genmeim/rinnai-serial-decoder/master/Doc/Timing%20charts/HEAD%20700us.png)
 ## 1 Bit
 ![4](https://raw.githubusercontent.com/genmeim/rinnai-serial-decoder/master/Doc/Timing%20charts/BIT%20450us.png)
-## Gap
+## Gap(s) between Bits
 High -> Low : Gapless
 
-High -> Hith, Low -> Low : Gap x1
+High -> High, Low -> Low : Gap x1
 
 Low -> High : Gap x2
 
