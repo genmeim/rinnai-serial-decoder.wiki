@@ -4,9 +4,9 @@ INF-1,INF-2 : Words from Hot Water Unit
 
 SC, BC, MC :  Words from Remote Controller
 
-D0 : Rx (contains self echo)
+D0 : [pinout](https://github.com/genmeim/rinnai-serial-decoder/blob/master/Doc/pinout.png) (contains self echo)
 
-D1 : Tx
+D1 : [pinout](https://github.com/genmeim/rinnai-serial-decoder/blob/master/Doc/pinout.png)
 ![1](https://raw.githubusercontent.com/genmeim/rinnai-serial-decoder/master/Doc/Timing%20charts/FRAME%20250ms.png)
 ## 1 Word
 Header + 48 Bits
