@@ -23,7 +23,7 @@ High -> High, Low -> Low : Gap x1
 Low -> High : Gap x2
 
 ![5](https://raw.githubusercontent.com/genmeim/rinnai-serial-decoder/master/Doc/Timing%20charts/GAP%20150us.png)
-Interestingly, gaps count is always same in the same word (has any bit length). Try [this](https://github.com/genmeim/rinnai-serial-decoder/blob/master/tools/gaps.py).
+Interestingly, gaps count is always same in the any word (has same bit length). Try [this](https://github.com/genmeim/rinnai-serial-decoder/blob/master/tools/gaps.py).
 ## SC Position
 ![6](https://raw.githubusercontent.com/genmeim/rinnai-serial-decoder/master/Doc/Timing%20charts/SC%20pkt%20begin%2010ms.png)
 ## MC Position
